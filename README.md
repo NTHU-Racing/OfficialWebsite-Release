@@ -2,8 +2,8 @@
 
 Public website deployment files only.
 
-Release: 2026-12-17-pre-release-7595e29
+Release: 2026-12-18-pre-release-f27ab45
 Source branch: release/pre-release
-Source commit: 7595e294c1d0117ebd3f281fa8328a1b32dcef22
+Source commit: f27ab45b9ec81aeb37473817a6aa5a7acf415926
 
 Manual releases only. Local development does not update this site.

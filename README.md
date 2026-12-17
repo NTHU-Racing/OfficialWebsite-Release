@@ -2,7 +2,8 @@
 
 Public website deployment files only.
 
-Release: 2026-11-14-main-1e4afa1
-Source main commit: 1e4afa15b2d0e4cadf7199c104c562fbdbb41813
+Release: 2026-12-17-pre-release-7595e29
+Source branch: release/pre-release
+Source commit: 7595e294c1d0117ebd3f281fa8328a1b32dcef22
 
 Manual releases only. Local development does not update this site.

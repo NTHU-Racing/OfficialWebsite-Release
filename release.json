@@ -1,8 +1,8 @@
 {
   "source_repository": "NTHU-Racing/OfficialWebsite",
   "source_branch": "release/pre-release",
-  "source_commit": "f27ab45b9ec81aeb37473817a6aa5a7acf415926",
-  "release_id": "2026-12-18-pre-release-f27ab45-root-seo",
+  "source_commit": "1dca9120bae19a88c947cafcfb4d0dabd7b62261",
+  "release_id": "2026-12-18-pre-release-1dca912",
   "base_path": "/",
   "release_repository": "NTHU-Racing/OfficialWebsite-Release",
   "publication": "manual release only",
